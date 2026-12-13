@@ -8,7 +8,8 @@ Aplikasi sederhana berbasis Java Swing untuk memasukkan dan menampilkan data mah
 
 ## Tampilan Program
 
-![Tampilan program](tampilan.png)
+<img width="959" height="496" alt="Screenshot 2026-12-13 221224" src="https://github.com/user-attachments/assets/5e8d6227-75a5-400c-b980-1b6ed528e104" />
+
 
 ## Fitur
 
